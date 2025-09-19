@@ -1,1 +1,11 @@
-
+[
+  {"CadetId": "25012357", "name": "Sheikh Abrar Jarif", "rank": "Cadet Corporal"},
+  {"CadetId": "25012359", "name": "Md. Afnan Iqbal", "rank": "Cadet Corporal"},
+  {"CadetId": "25012356", "name": "Shahad Mahmud", "rank": "Cadet Lance Corporal"},
+  {"CadetId": "25012355", "name": "Md. Samiul Islam", "rank": "Cadet Lance Corporal"},
+  {"CadetId": "25012352", "name": "Mahomudul Hasan Ove", "rank": "Cadet"},
+  {"CadetId": "25012353", "name": "Arshil Mohammed", "rank": "Cadet"},
+  {"CadetId": "25012358", "name": "Muhammad Abrar Rahman", "rank": "Cadet"},
+  {"CadetId": "24012252", "name": "Md. Mustahsin Uddin Rifat", "rank": "Cadet"},
+  {"CadetId": "24012260", "name": "Md. Siam Khan", "rank": "Cadet"}
+]
